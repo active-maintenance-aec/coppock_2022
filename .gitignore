@@ -25,3 +25,6 @@ report/maintained/
 .Rproj.user/
 .Rhistory
 .DS_Store
+
+# Rendering README.qmd writes the report here too; the tracked copy is report/.
+/coppock_2022_report.pdf
